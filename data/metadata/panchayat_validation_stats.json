@@ -1,0 +1,120 @@
+{
+  "level": "gram_panchayats",
+  "raw_rows": 319287,
+  "excluded_unmapped_no_gp_code": 53275,
+  "repaired_invalid_geometries": 750,
+  "dropped_empty": 3,
+  "valid_features": 227055,
+  "lgd_matched_count": 224334,
+  "lgd_match_pct": 98.8,
+  "states_with_panchayats": 26,
+  "blocks_sharded": 6354,
+  "districts_sharded": 642,
+  "by_state": {
+    "32": {
+      "valid": 941,
+      "matched": 593
+    },
+    "31": {
+      "valid": 10,
+      "matched": 10
+    },
+    "29": {
+      "valid": 5948,
+      "matched": 5928
+    },
+    "33": {
+      "valid": 11452,
+      "matched": 11408
+    },
+    "34": {
+      "valid": 71,
+      "matched": 71
+    },
+    "28": {
+      "valid": 10310,
+      "matched": 10276
+    },
+    "36": {
+      "valid": 8154,
+      "matched": 8003
+    },
+    "21": {
+      "valid": 6782,
+      "matched": 6717
+    },
+    "22": {
+      "valid": 11231,
+      "matched": 11192
+    },
+    "27": {
+      "valid": 27352,
+      "matched": 27301
+    },
+    "30": {
+      "valid": 178,
+      "matched": 178
+    },
+    "24": {
+      "valid": 13650,
+      "matched": 13539
+    },
+    "38": {
+      "valid": 30,
+      "matched": 30
+    },
+    "23": {
+      "valid": 21616,
+      "matched": 21562
+    },
+    "8": {
+      "valid": 10949,
+      "matched": 10683
+    },
+    "3": {
+      "valid": 10876,
+      "matched": 10874
+    },
+    "6": {
+      "valid": 5458,
+      "matched": 5449
+    },
+    "9": {
+      "valid": 56138,
+      "matched": 55659
+    },
+    "5": {
+      "valid": 7407,
+      "matched": 7362
+    },
+    "20": {
+      "valid": 4132,
+      "matched": 4124
+    },
+    "19": {
+      "valid": 3256,
+      "matched": 3256
+    },
+    "10": {
+      "valid": 7877,
+      "matched": 7786
+    },
+    "18": {
+      "valid": 2563,
+      "matched": 2052
+    },
+    "16": {
+      "valid": 601,
+      "matched": 217
+    },
+    "17": {
+      "valid": 1,
+      "matched": 1
+    },
+    "35": {
+      "valid": 72,
+      "matched": 63
+    }
+  },
+  "elapsed_s": 682.6
+}

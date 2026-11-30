@@ -1,0 +1,82 @@
+@import '@fontsource/inter/400.css';
+@import '@fontsource/inter/500.css';
+@import '@fontsource/inter/600.css';
+@import '@fontsource/inter/700.css';
+@import '@fontsource/jetbrains-mono/400.css';
+@import '@fontsource/jetbrains-mono/500.css';
+@import 'leaflet/dist/leaflet.css';
+@import './styles/tokens.css';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html,
+  body {
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    background-color: var(--bg-canvas);
+    color: var(--text-primary);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Custom sleek dark scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: var(--bg-canvas);
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.22);
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(148, 163, 184, 0.36);
+}
+
+/* Leaflet Enterprise Dark Overrides */
+.leaflet-container {
+  background: #070C17 !important;
+  font-family: 'Inter', system-ui, sans-serif !important;
+}
+
+/* Render open-source OSM tiles in deep-navy dark theme without requiring paid API keys */
+.mc-osm-dark-tiles .leaflet-tile-pane {
+  filter: invert(100%) hue-rotate(180deg) brightness(88%) contrast(92%) saturate(60%);
+  opacity: 0.72;
+}
+
+.leaflet-control-attribution {
+  background: rgba(6, 10, 19, 0.82) !important;
+  color: #64748B !important;
+  font-size: 10px !important;
+  border-top: 1px solid rgba(148, 163, 184, 0.12);
+  border-left: 1px solid rgba(148, 163, 184, 0.12);
+  padding: 2px 6px !important;
+}
+
+.leaflet-control-attribution a {
+  color: #94A3B8 !important;
+}
+
+.mc-leaflet-tooltip {
+  background: rgba(9, 14, 26, 0.96) !important;
+  border: 1px solid rgba(148, 163, 184, 0.26) !important;
+  border-radius: 6px !important;
+  color: #F1F5F9 !important;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45) !important;
+  padding: 8px 10px !important;
+  font-size: 12px !important;
+}
+
+.mc-leaflet-tooltip::before {
+  border-top-color: rgba(148, 163, 184, 0.26) !important;
+}

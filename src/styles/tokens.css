@@ -1,0 +1,38 @@
+:root {
+  /* Core Surfaces */
+  --bg-canvas: #090E1A;
+  --bg-canvas-elevated: #0C1324;
+  --bg-sidebar: #060A13;
+  --bg-surface: #0F1729;
+  --bg-surface-hover: #141F36;
+  --bg-surface-inset: #0B1120;
+
+  /* Borders */
+  --border-subtle: rgba(148, 163, 184, 0.12);
+  --border-default: rgba(148, 163, 184, 0.20);
+  --border-active: rgba(45, 212, 191, 0.45);
+
+  /* Brand & Telemetry Accents */
+  --accent-teal: #14B8A6;
+  --accent-teal-bright: #2DD4BF;
+  --accent-teal-muted: rgba(20, 184, 166, 0.14);
+  --accent-sky: #38BDF8;
+  --accent-sky-muted: rgba(56, 189, 248, 0.14);
+
+  /* Status Semantics */
+  --status-warning: #F59E0B;
+  --status-warning-muted: rgba(245, 158, 11, 0.14);
+  --status-critical: #E05252;
+  --status-critical-muted: rgba(224, 82, 82, 0.14);
+  --status-verified: #2DD4BF;
+
+  /* Typography */
+  --text-primary: #F1F5F9;
+  --text-secondary: #94A3B8;
+  --text-muted: #64748B;
+
+  /* Layout Metrics */
+  --sidebar-width: 248px;
+  --sidebar-collapsed: 68px;
+  --topnav-height: 56px;
+}

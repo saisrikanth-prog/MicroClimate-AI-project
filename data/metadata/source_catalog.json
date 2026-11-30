@@ -1,0 +1,57 @@
+{
+  "generatedAt": "2026-11-27T11:26:54Z",
+  "sources": [
+    {
+      "id": "lgd_directory_2026",
+      "name": "Local Government Directory (LGD) Official Administrative Code Tables",
+      "publisher": "Ministry of Panchayati Raj, Government of India (archived via ramSeraph/opendata)",
+      "url": "https://lgdirectory.gov.in/ | https://ramseraph.github.io/opendata/lgd/",
+      "observedDate": "2026-11-26",
+      "license": "Government Open Data License - India / Public Record",
+      "entities": [
+        "states (36)",
+        "districts (790)",
+        "subdistricts (7,112)",
+        "blocks (7,343)",
+        "pri_local_bodies (266,254)",
+        "villages (677,729)"
+      ]
+    },
+    {
+      "id": "lgd_bharatmaps_gis",
+      "name": "LGD / Bharatmaps Administrative Boundary Polygons",
+      "publisher": "NIC Bharatmaps / Ministry of Panchayati Raj (archived via ramSeraph/indian_admin_boundaries)",
+      "url": "https://mapservice.gov.in/gismapservice/rest/services/BharatMapService/ | https://github.com/ramSeraph/indian_admin_boundaries",
+      "datasetDate": "2024\u20132025",
+      "license": "CC0 1.0 + Government of India Public Map Attribution",
+      "layers": [
+        "LGD_States",
+        "LGD_Districts",
+        "LGD_Subdistricts",
+        "LGD_Blocks",
+        "LGD_panchayats",
+        "LGD_Villages"
+      ]
+    },
+    {
+      "id": "kerala_lsgd_osm",
+      "name": "Kerala Local Self-Government Department (941 Grama Panchayats)",
+      "publisher": "OpenStreetMap India / LSGD Kerala",
+      "datasetDate": "2025",
+      "license": "ODbL 1.0",
+      "note": "Retained as authoritative 100% Kerala Grama Panchayat baseline (941/941) alongside 0.28 deg ERA5 reanalysis."
+    },
+    {
+      "id": "survey_of_india_portal",
+      "name": "Survey of India Village Boundary Database",
+      "url": "https://surveyofindia.gov.in/pages/village-boundary-data-base-of-entire-india",
+      "accessNote": "Direct state ZIP archive catalog inspected (26 state links discovered; Chandigarh, Goa, Kerala shapefiles schema-verified). Remaining portal products on onlinemaps.surveyofindia.gov.in require user registration."
+    },
+    {
+      "id": "climate_grids",
+      "name": "NASA POWER (2020\u20132026), Open-Meteo ERA5 (2025/Nov 2026), Open-Meteo Forecast (2026), CMIP6 (2027)",
+      "resolution": "1.0 deg (~111 km) nationwide + 0.28 deg (~31 km) Kerala ERA5 2025",
+      "disclaimer": "Coarse gridded climate data spatially aggregated onto administrative boundaries; not direct local weather station telemetry."
+    }
+  ]
+}

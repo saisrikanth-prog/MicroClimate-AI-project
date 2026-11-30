@@ -1,0 +1,1777 @@
+{
+  "generatedAt": "2026-11-27T13:49:42Z",
+  "statesTotal": 36,
+  "totals": {
+    "states": 36,
+    "statesWithGpPolygons": 26,
+    "statesVerifiedCompleteGp": 15,
+    "districtsDirectory": 790,
+    "districtsValid": 785,
+    "districtsLgdMatched": 771,
+    "blocksDirectory": 7343,
+    "blocksValid": 7143,
+    "blocksLgdMatched": 7074,
+    "blocksParentMatched": 6890,
+    "blocksContainmentVerified": 7101,
+    "subdistrictsDirectory": 7112,
+    "subdistrictsValid": 6469,
+    "subdistrictsLgdMatched": 6144,
+    "panchayatsDirectory": 258698,
+    "panchayatsValid": 227055,
+    "panchayatsLgdMatched": 224334,
+    "panchayatsRawShapefileRows": 319287,
+    "panchayatsExcludedNonGpRows": 53275,
+    "villagesDirectory": 677729,
+    "villagesValid": 585164,
+    "villagesLgdMatched": 535184,
+    "lgdOverallMatchPct": 98.7
+  },
+  "states": [
+    {
+      "stateCode": "35",
+      "stateName": "Andaman And Nicobar Islands",
+      "type": "Union Territory",
+      "districts": {
+        "directoryRecords": 3,
+        "validPolygons": 3,
+        "lgdReference": 3,
+        "lgdMatched": 3,
+        "lgdMatchPct": 100.0
+      },
+      "blocks": {
+        "directoryRecords": 9,
+        "validPolygons": 9,
+        "lgdReference": 9,
+        "lgdMatched": 9,
+        "parentDistrictMatched": 9,
+        "containmentVerified": 9,
+        "lgdMatchPct": 100.0
+      },
+      "subdistricts": {
+        "directoryRecords": 9,
+        "validPolygons": 9,
+        "lgdReference": 9,
+        "lgdMatched": 9,
+        "lgdMatchPct": 100.0
+      },
+      "panchayats": {
+        "directoryRecords": 70,
+        "validPolygons": 72,
+        "lgdReference": 70,
+        "lgdMatched": 63,
+        "polygonCoveragePct": 100.0,
+        "lgdMatchPct": 87.5
+      },
+      "villages": {
+        "directoryRecords": 559,
+        "validPolygons": 786,
+        "lgdReference": 559,
+        "lgdMatched": 190,
+        "lgdMatchPct": 24.2
+      },
+      "lgdMatchPct": 90.3,
+      "datasetSource": "LGD Directory (2026-11-26) + LGD/Bharatmaps Districts, Blocks & Sub-Districts + LGD/Bharatmaps GramPanchayat_Boundary + LGD/Bharatmaps Village_Boundary",
+      "datasetDate": "2024\u20132026 (LGD directory 2026-11-26)",
+      "validationStatus": "Validated Partial (Incomplete GPs)"
+    },
+    {
+      "stateCode": "28",
+      "stateName": "Andhra Pradesh",
+      "type": "State",
+      "districts": {
+        "directoryRecords": 28,
+        "validPolygons": 26,
+        "lgdReference": 28,
+        "lgdMatched": 26,
+        "lgdMatchPct": 100.0
+      },
+      "blocks": {
+        "directoryRecords": 668,
+        "validPolygons": 670,
+        "lgdReference": 668,
+        "lgdMatched": 668,
+        "parentDistrictMatched": 606,
+        "containmentVerified": 670,
+        "lgdMatchPct": 99.7
+      },
+      "subdistricts": {
+        "directoryRecords": 688,
+        "validPolygons": 671,
+        "lgdReference": 688,
+        "lgdMatched": 669,
+        "lgdMatchPct": 99.7
+      },
+      "panchayats": {
+        "directoryRecords": 13327,
+        "validPolygons": 10310,
+        "lgdReference": 13327,
+        "lgdMatched": 10276,
+        "polygonCoveragePct": 77.4,
+        "lgdMatchPct": 99.7
+      },
+      "villages": {
+        "directoryRecords": 17957,
+        "validPolygons": 15429,
+        "lgdReference": 17957,
+        "lgdMatched": 14460,
+        "lgdMatchPct": 93.7
+      },
+      "lgdMatchPct": 99.7,
+      "datasetSource": "LGD Directory (2026-11-26) + LGD/Bharatmaps Districts, Blocks & Sub-Districts + LGD/Bharatmaps GramPanchayat_Boundary + LGD/Bharatmaps Village_Boundary",
+      "datasetDate": "2024\u20132026 (LGD directory 2026-11-26)",
+      "validationStatus": "Validated Partial (Incomplete GPs)"
+    },
+    {
+      "stateCode": "12",
+      "stateName": "Arunachal Pradesh",
+      "type": "State",
+      "districts": {
+        "directoryRecords": 27,
+        "validPolygons": 26,
+        "lgdReference": 27,
+        "lgdMatched": 26,
+        "lgdMatchPct": 100.0
+      },
+      "blocks": {
+        "directoryRecords": 129,
+        "validPolygons": 125,
+        "lgdReference": 129,
+        "lgdMatched": 101,
+        "parentDistrictMatched": 97,
+        "containmentVerified": 125,
+        "lgdMatchPct": 80.8
+      },
+      "subdistricts": {
+        "directoryRecords": 209,
+        "validPolygons": 185,
+        "lgdReference": 209,
+        "lgdMatched": 171,
+        "lgdMatchPct": 92.4
+      },
+      "panchayats": {
+        "directoryRecords": 2108,
+        "validPolygons": 0,
+        "lgdReference": 2108,
+        "lgdMatched": 0,
+        "polygonCoveragePct": 0.0,
+        "lgdMatchPct": 0.0
+      },
+      "villages": {
+        "directoryRecords": 5491,
+        "validPolygons": 0,
+        "lgdReference": 5491,
+        "lgdMatched": 0,
+        "lgdMatchPct": 0.0
+      },
+      "lgdMatchPct": 88.7,
+      "datasetSource": "LGD Directory (2026-11-26) + LGD/Bharatmaps Districts, Blocks & Sub-Districts",
+      "datasetDate": "2024\u20132026 (LGD directory 2026-11-26)",
+      "validationStatus": "Unvalidated / Partial Boundaries"
+    },
+    {
+      "stateCode": "18",
+      "stateName": "Assam",
+      "type": "State",
+      "districts": {
+        "directoryRecords": 35,
+        "validPolygons": 35,
+        "lgdReference": 35,
+        "lgdMatched": 35,
+        "lgdMatchPct": 100.0
+      },
+      "blocks": {
+        "directoryRecords": 241,
+        "validPolygons": 232,
+        "lgdReference": 241,
+        "lgdMatched": 223,
+        "parentDistrictMatched": 212,
+        "containmentVerified": 232,
+        "lgdMatchPct": 96.1
+      },
+      "subdistricts": {
+        "directoryRecords": 161,
+        "validPolygons": 172,
+        "lgdReference": 161,
+        "lgdMatched": 164,
+        "lgdMatchPct": 95.3
+      },
+      "panchayats": {
+        "directoryRecords": 2192,
+        "validPolygons": 2563,
+        "lgdReference": 2192,
+        "lgdMatched": 2052,
+        "polygonCoveragePct": 100.0,
+        "lgdMatchPct": 80.1
+      },
+      "villages": {
+        "directoryRecords": 29443,
+        "validPolygons": 19444,
+        "lgdReference": 29443,
+        "lgdMatched": 16144,
+        "lgdMatchPct": 83.0
+      },
+      "lgdMatchPct": 82.4,
+      "datasetSource": "LGD Directory (2026-11-26) + LGD/Bharatmaps Districts, Blocks & Sub-Districts + LGD/Bharatmaps GramPanchayat_Boundary + LGD/Bharatmaps Village_Boundary",
+      "datasetDate": "2024\u20132026 (LGD directory 2026-11-26)",
+      "validationStatus": "Validated Partial (Incomplete GPs)"
+    },
+    {
+      "stateCode": "10",
+      "stateName": "Bihar",
+      "type": "State",
+      "districts": {
+        "directoryRecords": 38,
+        "validPolygons": 38,
+        "lgdReference": 38,
+        "lgdMatched": 38,
+        "lgdMatchPct": 100.0
+      },
+      "blocks": {
+        "directoryRecords": 537,
+        "validPolygons": 534,
+        "lgdReference": 537,
+        "lgdMatched": 534,
+        "parentDistrictMatched": 534,
+        "containmentVerified": 534,
+        "lgdMatchPct": 100.0
+      },
+      "subdistricts": {
+        "directoryRecords": 537,
+        "validPolygons": 533,
+        "lgdReference": 537,
+        "lgdMatched": 533,
+        "lgdMatchPct": 100.0
+      },
+      "panchayats": {
+        "directoryRecords": 8051,
+        "validPolygons": 7877,
+        "lgdReference": 8051,
+        "lgdMatched": 7786,
+        "polygonCoveragePct": 97.8,
+        "lgdMatchPct": 98.8
+      },
+      "villages": {
+        "directoryRecords": 48927,
+        "validPolygons": 42142,
+        "lgdReference": 48927,
+        "lgdMatched": 41503,
+        "lgdMatchPct": 98.5
+      },
+      "lgdMatchPct": 99.0,
+      "datasetSource": "LGD Directory (2026-11-26) + LGD/Bharatmaps Districts, Blocks & Sub-Districts + LGD/Bharatmaps GramPanchayat_Boundary + LGD/Bharatmaps Village_Boundary",
+      "datasetDate": "2024\u20132026 (LGD directory 2026-11-26)",
+      "validationStatus": "Verified Complete (State-GP)"
+    },
+    {
+      "stateCode": "4",
+      "stateName": "Chandigarh",
+      "type": "Union Territory",
+      "districts": {
+        "directoryRecords": 1,
+        "validPolygons": 1,
+        "lgdReference": 1,
+        "lgdMatched": 1,
+        "lgdMatchPct": 100.0
+      },
+      "blocks": {
+        "directoryRecords": 1,
+        "validPolygons": 1,
+        "lgdReference": 1,
+        "lgdMatched": 1,
+        "parentDistrictMatched": 1,
+        "containmentVerified": 1,
+        "lgdMatchPct": 100.0
+      },
+      "subdistricts": {
+        "directoryRecords": 1,
+        "validPolygons": 1,
+        "lgdReference": 1,
+        "lgdMatched": 1,
+        "lgdMatchPct": 100.0
+      },
+      "panchayats": {
+        "directoryRecords": 0,
+        "validPolygons": 0,
+        "lgdReference": 0,
+        "lgdMatched": 0,
+        "polygonCoveragePct": 0.0,
+        "lgdMatchPct": 0.0
+      },
+      "villages": {
+        "directoryRecords": 0,
+        "validPolygons": 22,
+        "lgdReference": 0,
+        "lgdMatched": 0,
+        "lgdMatchPct": 0.0
+      },
+      "lgdMatchPct": 100.0,
+      "datasetSource": "LGD Directory (2026-11-26) + LGD/Bharatmaps Districts, Blocks & Sub-Districts + LGD/Bharatmaps Village_Boundary",
+      "datasetDate": "2024\u20132026 (LGD directory 2026-11-26)",
+      "validationStatus": "Validated District & Block (No GP Polygons)"
+    },
+    {
+      "stateCode": "22",
+      "stateName": "Chhattisgarh",
+      "type": "State",
+      "districts": {
+        "directoryRecords": 33,
+        "validPolygons": 33,
+        "lgdReference": 33,
+        "lgdMatched": 33,
+        "lgdMatchPct": 100.0
+      },
+      "blocks": {
+        "directoryRecords": 147,
+        "validPolygons": 146,
+        "lgdReference": 147,
+        "lgdMatched": 146,
+        "parentDistrictMatched": 145,
+        "containmentVerified": 146,
+        "lgdMatchPct": 100.0
+      },
+      "subdistricts": {
+        "directoryRecords": 252,
+        "validPolygons": 164,
+        "lgdReference": 252,
+        "lgdMatched": 163,
+        "lgdMatchPct": 99.4
+      },
+      "panchayats": {
+        "directoryRecords": 11690,
+        "validPolygons": 11231,
+        "lgdReference": 11690,
+        "lgdMatched": 11192,
+        "polygonCoveragePct": 96.1,
+        "lgdMatchPct": 99.7
+      },
+      "villages": {
+        "directoryRecords": 20650,
+        "validPolygons": 20466,
+        "lgdReference": 20650,
+        "lgdMatched": 17774,
+        "lgdMatchPct": 86.8
+      },
+      "lgdMatchPct": 99.7,
+      "datasetSource": "LGD Directory (2026-11-26) + LGD/Bharatmaps Districts, Blocks & Sub-Districts + LGD/Bharatmaps GramPanchayat_Boundary + LGD/Bharatmaps Village_Boundary",
+      "datasetDate": "2024\u20132026 (LGD directory 2026-11-26)",
+      "validationStatus": "Verified Complete (State-GP)"
+    },
+    {
+      "stateCode": "7",
+      "stateName": "Delhi",
+      "type": "Union Territory",
+      "districts": {
+        "directoryRecords": 13,
+        "validPolygons": 11,
+        "lgdReference": 13,
+        "lgdMatched": 10,
+        "lgdMatchPct": 90.9
+      },
+      "blocks": {
+        "directoryRecords": 0,
+        "validPolygons": 12,
+        "lgdReference": 0,
+        "lgdMatched": 0,
+        "parentDistrictMatched": 0,
+        "containmentVerified": 12,
+        "lgdMatchPct": 0.0
+      },
+      "subdistricts": {
+        "directoryRecords": 39,
+        "validPolygons": 34,
+        "lgdReference": 39,
+        "lgdMatched": 14,
+        "lgdMatchPct": 41.2
+      },
+      "panchayats": {
+        "directoryRecords": 0,
+        "validPolygons": 0,
+        "lgdReference": 0,
+        "lgdMatched": 0,
+        "polygonCoveragePct": 0.0,
+        "lgdMatchPct": 0.0
+      },
+      "villages": {
+        "directoryRecords": 353,
+        "validPolygons": 369,
+        "lgdReference": 353,
+        "lgdMatched": 194,
+        "lgdMatchPct": 52.6
+      },
+      "lgdMatchPct": 42.1,
+      "datasetSource": "LGD Directory (2026-11-26) + LGD/Bharatmaps Districts, Blocks & Sub-Districts + LGD/Bharatmaps Village_Boundary",
+      "datasetDate": "2024\u20132026 (LGD directory 2026-11-26)",
+      "validationStatus": "Unvalidated / Partial Boundaries"
+    },
+    {
+      "stateCode": "30",
+      "stateName": "Goa",
+      "type": "State",
+      "districts": {
+        "directoryRecords": 3,
+        "validPolygons": 2,
+        "lgdReference": 3,
+        "lgdMatched": 2,
+        "lgdMatchPct": 100.0
+      },
+      "blocks": {
+        "directoryRecords": 12,
+        "validPolygons": 12,
+        "lgdReference": 12,
+        "lgdMatched": 12,
+        "parentDistrictMatched": 7,
+        "containmentVerified": 12,
+        "lgdMatchPct": 100.0
+      },
+      "subdistricts": {
+        "directoryRecords": 12,
+        "validPolygons": 12,
+        "lgdReference": 12,
+        "lgdMatched": 12,
+        "lgdMatchPct": 100.0
+      },
+      "panchayats": {
+        "directoryRecords": 191,
+        "validPolygons": 178,
+        "lgdReference": 191,
+        "lgdMatched": 178,
+        "polygonCoveragePct": 93.2,
+        "lgdMatchPct": 100.0
+      },
+      "villages": {
+        "directoryRecords": 429,
+        "validPolygons": 384,
+        "lgdReference": 429,
+        "lgdMatched": 347,
+        "lgdMatchPct": 90.4
+      },
+      "lgdMatchPct": 100.0,
+      "datasetSource": "LGD Directory (2026-11-26) + LGD/Bharatmaps Districts, Blocks & Sub-Districts + LGD/Bharatmaps GramPanchayat_Boundary + LGD/Bharatmaps Village_Boundary",
+      "datasetDate": "2024\u20132026 (LGD directory 2026-11-26)",
+      "validationStatus": "Verified Complete (State-GP)"
+    },
+    {
+      "stateCode": "24",
+      "stateName": "Gujarat",
+      "type": "State",
+      "districts": {
+        "directoryRecords": 34,
+        "validPolygons": 33,
+        "lgdReference": 34,
+        "lgdMatched": 33,
+        "lgdMatchPct": 100.0
+      },
+      "blocks": {
+        "directoryRecords": 267,
+        "validPolygons": 251,
+        "lgdReference": 267,
+        "lgdMatched": 250,
+        "parentDistrictMatched": 244,
+        "containmentVerified": 251,
+        "lgdMatchPct": 99.6
+      },
+      "subdistricts": {
+        "directoryRecords": 309,
+        "validPolygons": 252,
+        "lgdReference": 309,
+        "lgdMatched": 248,
+        "lgdMatchPct": 98.4
+      },
+      "panchayats": {
+        "directoryRecords": 14607,
+        "validPolygons": 13650,
+        "lgdReference": 14607,
+        "lgdMatched": 13539,
+        "polygonCoveragePct": 93.4,
+        "lgdMatchPct": 99.2
+      },
+      "villages": {
+        "directoryRecords": 19201,
+        "validPolygons": 18762,
+        "lgdReference": 19201,
+        "lgdMatched": 18184,
+        "lgdMatchPct": 96.9
+      },
+      "lgdMatchPct": 99.2,
+      "datasetSource": "LGD Directory (2026-11-26) + LGD/Bharatmaps Districts, Blocks & Sub-Districts + LGD/Bharatmaps GramPanchayat_Boundary + LGD/Bharatmaps Village_Boundary",
+      "datasetDate": "2024\u20132026 (LGD directory 2026-11-26)",
+      "validationStatus": "Verified Complete (State-GP)"
+    },
+    {
+      "stateCode": "6",
+      "stateName": "Haryana",
+      "type": "State",
+      "districts": {
+        "directoryRecords": 23,
+        "validPolygons": 22,
+        "lgdReference": 23,
+        "lgdMatched": 22,
+        "lgdMatchPct": 100.0
+      },
+      "blocks": {
+        "directoryRecords": 143,
+        "validPolygons": 142,
+        "lgdReference": 143,
+        "lgdMatched": 142,
+        "parentDistrictMatched": 139,
+        "containmentVerified": 142,
+        "lgdMatchPct": 100.0
+      },
+      "subdistricts": {
+        "directoryRecords": 143,
+        "validPolygons": 81,
+        "lgdReference": 143,
+        "lgdMatched": 81,
+        "lgdMatchPct": 100.0
+      },
+      "panchayats": {
+        "directoryRecords": 6230,
+        "validPolygons": 5458,
+        "lgdReference": 6230,
+        "lgdMatched": 5449,
+        "polygonCoveragePct": 87.6,
+        "lgdMatchPct": 99.8
+      },
+      "villages": {
+        "directoryRecords": 7090,
+        "validPolygons": 6696,
+        "lgdReference": 7090,
+        "lgdMatched": 6351,
+        "lgdMatchPct": 94.8
+      },
+      "lgdMatchPct": 99.8,
+      "datasetSource": "LGD Directory (2026-11-26) + LGD/Bharatmaps Districts, Blocks & Sub-Districts + LGD/Bharatmaps GramPanchayat_Boundary + LGD/Bharatmaps Village_Boundary",
+      "datasetDate": "2024\u20132026 (LGD directory 2026-11-26)",
+      "validationStatus": "Verified Complete (State-GP)"
+    },
+    {
+      "stateCode": "2",
+      "stateName": "Himachal Pradesh",
+      "type": "State",
+      "districts": {
+        "directoryRecords": 12,
+        "validPolygons": 12,
+        "lgdReference": 12,
+        "lgdMatched": 12,
+        "lgdMatchPct": 100.0
+      },
+      "blocks": {
+        "directoryRecords": 92,
+        "validPolygons": 81,
+        "lgdReference": 92,
+        "lgdMatched": 81,
+        "parentDistrictMatched": 81,
+        "containmentVerified": 81,
+        "lgdMatchPct": 100.0
+      },
+      "subdistricts": {
+        "directoryRecords": 193,
+        "validPolygons": 123,
+        "lgdReference": 193,
+        "lgdMatched": 123,
+        "lgdMatchPct": 100.0
+      },
+      "panchayats": {
+        "directoryRecords": 3758,
+        "validPolygons": 0,
+        "lgdReference": 3758,
+        "lgdMatched": 0,
+        "polygonCoveragePct": 0.0,
+        "lgdMatchPct": 0.0
+      },
+      "villages": {
+        "directoryRecords": 21595,
+        "validPolygons": 0,
+        "lgdReference": 21595,
+        "lgdMatched": 0,
+        "lgdMatchPct": 0.0
+      },
+      "lgdMatchPct": 100.0,
+      "datasetSource": "LGD Directory (2026-11-26) + LGD/Bharatmaps Districts, Blocks & Sub-Districts",
+      "datasetDate": "2024\u20132026 (LGD directory 2026-11-26)",
+      "validationStatus": "Validated District & Block (No GP Polygons)"
+    },
+    {
+      "stateCode": "1",
+      "stateName": "Jammu And Kashmir",
+      "type": "Union Territory",
+      "districts": {
+        "directoryRecords": 20,
+        "validPolygons": 22,
+        "lgdReference": 20,
+        "lgdMatched": 20,
+        "lgdMatchPct": 90.9
+      },
+      "blocks": {
+        "directoryRecords": 285,
+        "validPolygons": 257,
+        "lgdReference": 285,
+        "lgdMatched": 250,
+        "parentDistrictMatched": 246,
+        "containmentVerified": 254,
+        "lgdMatchPct": 97.3
+      },
+      "subdistricts": {
+        "directoryRecords": 208,
+        "validPolygons": 78,
+        "lgdReference": 208,
+        "lgdMatched": 72,
+        "lgdMatchPct": 92.3
+      },
+      "panchayats": {
+        "directoryRecords": 4291,
+        "validPolygons": 0,
+        "lgdReference": 4291,
+        "lgdMatched": 0,
+        "polygonCoveragePct": 0.0,
+        "lgdMatchPct": 0.0
+      },
+      "villages": {
+        "directoryRecords": 6857,
+        "validPolygons": 6639,
+        "lgdReference": 6857,
+        "lgdMatched": 0,
+        "lgdMatchPct": 0.0
+      },
+      "lgdMatchPct": 95.8,
+      "datasetSource": "LGD Directory (2026-11-26) + LGD/Bharatmaps Districts, Blocks & Sub-Districts + ISRO Bhuvan (J&K Villages)",
+      "datasetDate": "2024\u20132026 (LGD directory 2026-11-26)",
+      "validationStatus": "Validated District & Block (No GP Polygons)"
+    },
+    {
+      "stateCode": "20",
+      "stateName": "Jharkhand",
+      "type": "State",
+      "districts": {
+        "directoryRecords": 24,
+        "validPolygons": 24,
+        "lgdReference": 24,
+        "lgdMatched": 24,
+        "lgdMatchPct": 100.0
+      },
+      "blocks": {
+        "directoryRecords": 264,
+        "validPolygons": 262,
+        "lgdReference": 264,
+        "lgdMatched": 262,
+        "parentDistrictMatched": 258,
+        "containmentVerified": 262,
+        "lgdMatchPct": 100.0
+      },
+      "subdistricts": {
+        "directoryRecords": 264,
+        "validPolygons": 270,
+        "lgdReference": 264,
+        "lgdMatched": 263,
+        "lgdMatchPct": 97.4
+      },
+      "panchayats": {
+        "directoryRecords": 4345,
+        "validPolygons": 4132,
+        "lgdReference": 4345,
+        "lgdMatched": 4124,
+        "polygonCoveragePct": 95.1,
+        "lgdMatchPct": 99.8
+      },
+      "villages": {
+        "directoryRecords": 32737,
+        "validPolygons": 32306,
+        "lgdReference": 32737,
+        "lgdMatched": 31556,
+        "lgdMatchPct": 97.7
+      },
+      "lgdMatchPct": 99.7,
+      "datasetSource": "LGD Directory (2026-11-26) + LGD/Bharatmaps Districts, Blocks & Sub-Districts + LGD/Bharatmaps GramPanchayat_Boundary + LGD/Bharatmaps Village_Boundary",
+      "datasetDate": "2024\u20132026 (LGD directory 2026-11-26)",
+      "validationStatus": "Verified Complete (State-GP)"
+    },
+    {
+      "stateCode": "29",
+      "stateName": "Karnataka",
+      "type": "State",
+      "districts": {
+        "directoryRecords": 31,
+        "validPolygons": 31,
+        "lgdReference": 31,
+        "lgdMatched": 31,
+        "lgdMatchPct": 100.0
+      },
+      "blocks": {
+        "directoryRecords": 237,
+        "validPolygons": 234,
+        "lgdReference": 237,
+        "lgdMatched": 233,
+        "parentDistrictMatched": 233,
+        "containmentVerified": 234,
+        "lgdMatchPct": 99.6
+      },
+      "subdistricts": {
+        "directoryRecords": 240,
+        "validPolygons": 234,
+        "lgdReference": 240,
+        "lgdMatched": 234,
+        "lgdMatchPct": 100.0
+      },
+      "panchayats": {
+        "directoryRecords": 5946,
+        "validPolygons": 5948,
+        "lgdReference": 5946,
+        "lgdMatched": 5928,
+        "polygonCoveragePct": 100.0,
+        "lgdMatchPct": 99.7
+      },
+      "villages": {
+        "directoryRecords": 30775,
+        "validPolygons": 30414,
+        "lgdReference": 30775,
+        "lgdMatched": 30059,
+        "lgdMatchPct": 98.8
+      },
+      "lgdMatchPct": 99.7,
+      "datasetSource": "LGD Directory (2026-11-26) + LGD/Bharatmaps Districts, Blocks & Sub-Districts + LGD/Bharatmaps GramPanchayat_Boundary + LGD/Bharatmaps Village_Boundary",
+      "datasetDate": "2024\u20132026 (LGD directory 2026-11-26)",
+      "validationStatus": "Verified Complete (State-GP)"
+    },
+    {
+      "stateCode": "32",
+      "stateName": "Kerala",
+      "type": "State",
+      "districts": {
+        "directoryRecords": 14,
+        "validPolygons": 14,
+        "lgdReference": 14,
+        "lgdMatched": 14,
+        "lgdMatchPct": 100.0
+      },
+      "blocks": {
+        "directoryRecords": 152,
+        "validPolygons": 152,
+        "lgdReference": 152,
+        "lgdMatched": 152,
+        "parentDistrictMatched": 152,
+        "containmentVerified": 152,
+        "lgdMatchPct": 100.0
+      },
+      "subdistricts": {
+        "directoryRecords": 78,
+        "validPolygons": 76,
+        "lgdReference": 78,
+        "lgdMatched": 76,
+        "lgdMatchPct": 100.0
+      },
+      "panchayats": {
+        "directoryRecords": 941,
+        "validPolygons": 941,
+        "lgdReference": 941,
+        "lgdMatched": 593,
+        "polygonCoveragePct": 100.0,
+        "lgdMatchPct": 63.0
+      },
+      "villages": {
+        "directoryRecords": 1666,
+        "validPolygons": 1533,
+        "lgdReference": 1666,
+        "lgdMatched": 1454,
+        "lgdMatchPct": 94.8
+      },
+      "lgdMatchPct": 70.6,
+      "datasetSource": "LGD Directory (2026-11-26) + LGD/Bharatmaps Districts, Blocks & Sub-Districts + LSGD Kerala (941 GPs) + LGD/Bharatmaps Village_Boundary",
+      "datasetDate": "2024\u20132026 (LGD directory 2026-11-26)",
+      "validationStatus": "Validated Partial (Incomplete GPs)"
+    },
+    {
+      "stateCode": "37",
+      "stateName": "Ladakh",
+      "type": "Union Territory",
+      "districts": {
+        "directoryRecords": 8,
+        "validPolygons": 2,
+        "lgdReference": 8,
+        "lgdMatched": 2,
+        "lgdMatchPct": 100.0
+      },
+      "blocks": {
+        "directoryRecords": 32,
+        "validPolygons": 20,
+        "lgdReference": 32,
+        "lgdMatched": 20,
+        "parentDistrictMatched": 20,
+        "containmentVerified": 20,
+        "lgdMatchPct": 100.0
+      },
+      "subdistricts": {
+        "directoryRecords": 32,
+        "validPolygons": 8,
+        "lgdReference": 32,
+        "lgdMatched": 6,
+        "lgdMatchPct": 75.0
+      },
+      "panchayats": {
+        "directoryRecords": 191,
+        "validPolygons": 0,
+        "lgdReference": 191,
+        "lgdMatched": 0,
+        "polygonCoveragePct": 0.0,
+        "lgdMatchPct": 0.0
+      },
+      "villages": {
+        "directoryRecords": 248,
+        "validPolygons": 0,
+        "lgdReference": 248,
+        "lgdMatched": 0,
+        "lgdMatchPct": 0.0
+      },
+      "lgdMatchPct": 93.3,
+      "datasetSource": "LGD Directory (2026-11-26) + LGD/Bharatmaps Districts, Blocks & Sub-Districts",
+      "datasetDate": "2024\u20132026 (LGD directory 2026-11-26)",
+      "validationStatus": "Validated District & Block (No GP Polygons)"
+    },
+    {
+      "stateCode": "31",
+      "stateName": "Lakshadweep",
+      "type": "Union Territory",
+      "districts": {
+        "directoryRecords": 1,
+        "validPolygons": 1,
+        "lgdReference": 1,
+        "lgdMatched": 1,
+        "lgdMatchPct": 100.0
+      },
+      "blocks": {
+        "directoryRecords": 10,
+        "validPolygons": 10,
+        "lgdReference": 10,
+        "lgdMatched": 10,
+        "parentDistrictMatched": 10,
+        "containmentVerified": 10,
+        "lgdMatchPct": 100.0
+      },
+      "subdistricts": {
+        "directoryRecords": 10,
+        "validPolygons": 10,
+        "lgdReference": 10,
+        "lgdMatched": 10,
+        "lgdMatchPct": 100.0
+      },
+      "panchayats": {
+        "directoryRecords": 10,
+        "validPolygons": 10,
+        "lgdReference": 10,
+        "lgdMatched": 10,
+        "polygonCoveragePct": 100.0,
+        "lgdMatchPct": 100.0
+      },
+      "villages": {
+        "directoryRecords": 27,
+        "validPolygons": 27,
+        "lgdReference": 27,
+        "lgdMatched": 27,
+        "lgdMatchPct": 100.0
+      },
+      "lgdMatchPct": 100.0,
+      "datasetSource": "LGD Directory (2026-11-26) + LGD/Bharatmaps Districts, Blocks & Sub-Districts + LGD/Bharatmaps GramPanchayat_Boundary + LGD/Bharatmaps Village_Boundary",
+      "datasetDate": "2024\u20132026 (LGD directory 2026-11-26)",
+      "validationStatus": "Verified Complete (State-GP)"
+    },
+    {
+      "stateCode": "23",
+      "stateName": "Madhya Pradesh",
+      "type": "State",
+      "districts": {
+        "directoryRecords": 55,
+        "validPolygons": 52,
+        "lgdReference": 55,
+        "lgdMatched": 52,
+        "lgdMatchPct": 100.0
+      },
+      "blocks": {
+        "directoryRecords": 313,
+        "validPolygons": 313,
+        "lgdReference": 313,
+        "lgdMatched": 313,
+        "parentDistrictMatched": 305,
+        "containmentVerified": 313,
+        "lgdMatchPct": 100.0
+      },
+      "subdistricts": {
+        "directoryRecords": 445,
+        "validPolygons": 416,
+        "lgdReference": 445,
+        "lgdMatched": 416,
+        "lgdMatchPct": 100.0
+      },
+      "panchayats": {
+        "directoryRecords": 23011,
+        "validPolygons": 21616,
+        "lgdReference": 23011,
+        "lgdMatched": 21562,
+        "polygonCoveragePct": 93.9,
+        "lgdMatchPct": 99.8
+      },
+      "villages": {
+        "directoryRecords": 57497,
+        "validPolygons": 47454,
+        "lgdReference": 57497,
+        "lgdMatched": 42623,
+        "lgdMatchPct": 89.8
+      },
+      "lgdMatchPct": 99.8,
+      "datasetSource": "LGD Directory (2026-11-26) + LGD/Bharatmaps Districts, Blocks & Sub-Districts + LGD/Bharatmaps GramPanchayat_Boundary + LGD/Bharatmaps Village_Boundary",
+      "datasetDate": "2024\u20132026 (LGD directory 2026-11-26)",
+      "validationStatus": "Verified Complete (State-GP)"
+    },
+    {
+      "stateCode": "27",
+      "stateName": "Maharashtra",
+      "type": "State",
+      "districts": {
+        "directoryRecords": 36,
+        "validPolygons": 36,
+        "lgdReference": 36,
+        "lgdMatched": 36,
+        "lgdMatchPct": 100.0
+      },
+      "blocks": {
+        "directoryRecords": 352,
+        "validPolygons": 357,
+        "lgdReference": 352,
+        "lgdMatched": 352,
+        "parentDistrictMatched": 352,
+        "containmentVerified": 357,
+        "lgdMatchPct": 98.6
+      },
+      "subdistricts": {
+        "directoryRecords": 358,
+        "validPolygons": 361,
+        "lgdReference": 358,
+        "lgdMatched": 356,
+        "lgdMatchPct": 98.6
+      },
+      "panchayats": {
+        "directoryRecords": 28090,
+        "validPolygons": 27352,
+        "lgdReference": 28090,
+        "lgdMatched": 27301,
+        "polygonCoveragePct": 97.4,
+        "lgdMatchPct": 99.8
+      },
+      "villages": {
+        "directoryRecords": 44930,
+        "validPolygons": 47828,
+        "lgdReference": 44930,
+        "lgdMatched": 42350,
+        "lgdMatchPct": 88.5
+      },
+      "lgdMatchPct": 99.8,
+      "datasetSource": "LGD Directory (2026-11-26) + LGD/Bharatmaps Districts, Blocks & Sub-Districts + LGD/Bharatmaps GramPanchayat_Boundary + LGD/Bharatmaps Village_Boundary",
+      "datasetDate": "2024\u20132026 (LGD directory 2026-11-26)",
+      "validationStatus": "Verified Complete (State-GP)"
+    },
+    {
+      "stateCode": "14",
+      "stateName": "Manipur",
+      "type": "State",
+      "districts": {
+        "directoryRecords": 16,
+        "validPolygons": 16,
+        "lgdReference": 16,
+        "lgdMatched": 16,
+        "lgdMatchPct": 100.0
+      },
+      "blocks": {
+        "directoryRecords": 70,
+        "validPolygons": 39,
+        "lgdReference": 70,
+        "lgdMatched": 39,
+        "parentDistrictMatched": 38,
+        "containmentVerified": 39,
+        "lgdMatchPct": 100.0
+      },
+      "subdistricts": {
+        "directoryRecords": 65,
+        "validPolygons": 39,
+        "lgdReference": 65,
+        "lgdMatched": 39,
+        "lgdMatchPct": 100.0
+      },
+      "panchayats": {
+        "directoryRecords": 162,
+        "validPolygons": 0,
+        "lgdReference": 162,
+        "lgdMatched": 0,
+        "polygonCoveragePct": 0.0,
+        "lgdMatchPct": 0.0
+      },
+      "villages": {
+        "directoryRecords": 3850,
+        "validPolygons": 0,
+        "lgdReference": 3850,
+        "lgdMatched": 0,
+        "lgdMatchPct": 0.0
+      },
+      "lgdMatchPct": 100.0,
+      "datasetSource": "LGD Directory (2026-11-26) + LGD/Bharatmaps Districts, Blocks & Sub-Districts",
+      "datasetDate": "2024\u20132026 (LGD directory 2026-11-26)",
+      "validationStatus": "Validated District & Block (No GP Polygons)"
+    },
+    {
+      "stateCode": "17",
+      "stateName": "Meghalaya",
+      "type": "State",
+      "districts": {
+        "directoryRecords": 12,
+        "validPolygons": 12,
+        "lgdReference": 12,
+        "lgdMatched": 12,
+        "lgdMatchPct": 100.0
+      },
+      "blocks": {
+        "directoryRecords": 56,
+        "validPolygons": 39,
+        "lgdReference": 56,
+        "lgdMatched": 39,
+        "parentDistrictMatched": 39,
+        "containmentVerified": 39,
+        "lgdMatchPct": 100.0
+      },
+      "subdistricts": {
+        "directoryRecords": 56,
+        "validPolygons": 39,
+        "lgdReference": 56,
+        "lgdMatched": 39,
+        "lgdMatchPct": 100.0
+      },
+      "panchayats": {
+        "directoryRecords": 0,
+        "validPolygons": 1,
+        "lgdReference": 0,
+        "lgdMatched": 1,
+        "polygonCoveragePct": 0.0,
+        "lgdMatchPct": 100.0
+      },
+      "villages": {
+        "directoryRecords": 7200,
+        "validPolygons": 0,
+        "lgdReference": 7200,
+        "lgdMatched": 0,
+        "lgdMatchPct": 0.0
+      },
+      "lgdMatchPct": 100.0,
+      "datasetSource": "LGD Directory (2026-11-26) + LGD/Bharatmaps Districts, Blocks & Sub-Districts + LGD/Bharatmaps GramPanchayat_Boundary",
+      "datasetDate": "2024\u20132026 (LGD directory 2026-11-26)",
+      "validationStatus": "Validated Partial (Incomplete GPs)"
+    },
+    {
+      "stateCode": "15",
+      "stateName": "Mizoram",
+      "type": "State",
+      "districts": {
+        "directoryRecords": 11,
+        "validPolygons": 11,
+        "lgdReference": 11,
+        "lgdMatched": 11,
+        "lgdMatchPct": 100.0
+      },
+      "blocks": {
+        "directoryRecords": 28,
+        "validPolygons": 26,
+        "lgdReference": 28,
+        "lgdMatched": 26,
+        "parentDistrictMatched": 26,
+        "containmentVerified": 26,
+        "lgdMatchPct": 100.0
+      },
+      "subdistricts": {
+        "directoryRecords": 28,
+        "validPolygons": 26,
+        "lgdReference": 28,
+        "lgdMatched": 26,
+        "lgdMatchPct": 100.0
+      },
+      "panchayats": {
+        "directoryRecords": 0,
+        "validPolygons": 0,
+        "lgdReference": 0,
+        "lgdMatched": 0,
+        "polygonCoveragePct": 0.0,
+        "lgdMatchPct": 0.0
+      },
+      "villages": {
+        "directoryRecords": 887,
+        "validPolygons": 0,
+        "lgdReference": 887,
+        "lgdMatched": 0,
+        "lgdMatchPct": 0.0
+      },
+      "lgdMatchPct": 100.0,
+      "datasetSource": "LGD Directory (2026-11-26) + LGD/Bharatmaps Districts, Blocks & Sub-Districts",
+      "datasetDate": "2024\u20132026 (LGD directory 2026-11-26)",
+      "validationStatus": "Validated District & Block (No GP Polygons)"
+    },
+    {
+      "stateCode": "13",
+      "stateName": "Nagaland",
+      "type": "State",
+      "districts": {
+        "directoryRecords": 17,
+        "validPolygons": 16,
+        "lgdReference": 17,
+        "lgdMatched": 16,
+        "lgdMatchPct": 100.0
+      },
+      "blocks": {
+        "directoryRecords": 76,
+        "validPolygons": 74,
+        "lgdReference": 76,
+        "lgdMatched": 74,
+        "parentDistrictMatched": 67,
+        "containmentVerified": 74,
+        "lgdMatchPct": 100.0
+      },
+      "subdistricts": {
+        "directoryRecords": 120,
+        "validPolygons": 112,
+        "lgdReference": 120,
+        "lgdMatched": 112,
+        "lgdMatchPct": 100.0
+      },
+      "panchayats": {
+        "directoryRecords": 0,
+        "validPolygons": 0,
+        "lgdReference": 0,
+        "lgdMatched": 0,
+        "polygonCoveragePct": 0.0,
+        "lgdMatchPct": 0.0
+      },
+      "villages": {
+        "directoryRecords": 1570,
+        "validPolygons": 0,
+        "lgdReference": 1570,
+        "lgdMatched": 0,
+        "lgdMatchPct": 0.0
+      },
+      "lgdMatchPct": 100.0,
+      "datasetSource": "LGD Directory (2026-11-26) + LGD/Bharatmaps Districts, Blocks & Sub-Districts",
+      "datasetDate": "2024\u20132026 (LGD directory 2026-11-26)",
+      "validationStatus": "Validated District & Block (No GP Polygons)"
+    },
+    {
+      "stateCode": "21",
+      "stateName": "Odisha",
+      "type": "State",
+      "districts": {
+        "directoryRecords": 30,
+        "validPolygons": 30,
+        "lgdReference": 30,
+        "lgdMatched": 30,
+        "lgdMatchPct": 100.0
+      },
+      "blocks": {
+        "directoryRecords": 314,
+        "validPolygons": 314,
+        "lgdReference": 314,
+        "lgdMatched": 314,
+        "parentDistrictMatched": 314,
+        "containmentVerified": 314,
+        "lgdMatchPct": 100.0
+      },
+      "subdistricts": {
+        "directoryRecords": 317,
+        "validPolygons": 476,
+        "lgdReference": 317,
+        "lgdMatched": 256,
+        "lgdMatchPct": 53.8
+      },
+      "panchayats": {
+        "directoryRecords": 6733,
+        "validPolygons": 6782,
+        "lgdReference": 6733,
+        "lgdMatched": 6717,
+        "polygonCoveragePct": 100.0,
+        "lgdMatchPct": 99.0
+      },
+      "villages": {
+        "directoryRecords": 51800,
+        "validPolygons": 52464,
+        "lgdReference": 51800,
+        "lgdMatched": 48392,
+        "lgdMatchPct": 92.2
+      },
+      "lgdMatchPct": 96.3,
+      "datasetSource": "LGD Directory (2026-11-26) + LGD/Bharatmaps Districts, Blocks & Sub-Districts + LGD/Bharatmaps GramPanchayat_Boundary + LGD/Bharatmaps Village_Boundary",
+      "datasetDate": "2024\u20132026 (LGD directory 2026-11-26)",
+      "validationStatus": "Verified Complete (State-GP)"
+    },
+    {
+      "stateCode": "34",
+      "stateName": "Puducherry",
+      "type": "Union Territory",
+      "districts": {
+        "directoryRecords": 2,
+        "validPolygons": 4,
+        "lgdReference": 2,
+        "lgdMatched": 2,
+        "lgdMatchPct": 50.0
+      },
+      "blocks": {
+        "directoryRecords": 4,
+        "validPolygons": 7,
+        "lgdReference": 4,
+        "lgdMatched": 4,
+        "parentDistrictMatched": 4,
+        "containmentVerified": 7,
+        "lgdMatchPct": 57.1
+      },
+      "subdistricts": {
+        "directoryRecords": 8,
+        "validPolygons": 8,
+        "lgdReference": 8,
+        "lgdMatched": 8,
+        "lgdMatchPct": 100.0
+      },
+      "panchayats": {
+        "directoryRecords": 108,
+        "validPolygons": 71,
+        "lgdReference": 108,
+        "lgdMatched": 71,
+        "polygonCoveragePct": 65.7,
+        "lgdMatchPct": 100.0
+      },
+      "villages": {
+        "directoryRecords": 129,
+        "validPolygons": 104,
+        "lgdReference": 129,
+        "lgdMatched": 95,
+        "lgdMatchPct": 91.3
+      },
+      "lgdMatchPct": 94.4,
+      "datasetSource": "LGD Directory (2026-11-26) + LGD/Bharatmaps Districts, Blocks & Sub-Districts + LGD/Bharatmaps GramPanchayat_Boundary + LGD/Bharatmaps Village_Boundary",
+      "datasetDate": "2024\u20132026 (LGD directory 2026-11-26)",
+      "validationStatus": "Unvalidated / Partial Boundaries"
+    },
+    {
+      "stateCode": "3",
+      "stateName": "Punjab",
+      "type": "State",
+      "districts": {
+        "directoryRecords": 23,
+        "validPolygons": 23,
+        "lgdReference": 23,
+        "lgdMatched": 23,
+        "lgdMatchPct": 100.0
+      },
+      "blocks": {
+        "directoryRecords": 161,
+        "validPolygons": 153,
+        "lgdReference": 161,
+        "lgdMatched": 153,
+        "parentDistrictMatched": 153,
+        "containmentVerified": 153,
+        "lgdMatchPct": 100.0
+      },
+      "subdistricts": {
+        "directoryRecords": 97,
+        "validPolygons": 79,
+        "lgdReference": 97,
+        "lgdMatched": 79,
+        "lgdMatchPct": 100.0
+      },
+      "panchayats": {
+        "directoryRecords": 13236,
+        "validPolygons": 10876,
+        "lgdReference": 13236,
+        "lgdMatched": 10874,
+        "polygonCoveragePct": 82.2,
+        "lgdMatchPct": 100.0
+      },
+      "villages": {
+        "directoryRecords": 13014,
+        "validPolygons": 12602,
+        "lgdReference": 13014,
+        "lgdMatched": 12034,
+        "lgdMatchPct": 95.5
+      },
+      "lgdMatchPct": 100.0,
+      "datasetSource": "LGD Directory (2026-11-26) + LGD/Bharatmaps Districts, Blocks & Sub-Districts + LGD/Bharatmaps GramPanchayat_Boundary + LGD/Bharatmaps Village_Boundary",
+      "datasetDate": "2024\u20132026 (LGD directory 2026-11-26)",
+      "validationStatus": "Validated Partial (Incomplete GPs)"
+    },
+    {
+      "stateCode": "8",
+      "stateName": "Rajasthan",
+      "type": "State",
+      "districts": {
+        "directoryRecords": 41,
+        "validPolygons": 50,
+        "lgdReference": 41,
+        "lgdMatched": 41,
+        "lgdMatchPct": 82.0
+      },
+      "blocks": {
+        "directoryRecords": 369,
+        "validPolygons": 348,
+        "lgdReference": 369,
+        "lgdMatched": 348,
+        "parentDistrictMatched": 296,
+        "containmentVerified": 309,
+        "lgdMatchPct": 100.0
+      },
+      "subdistricts": {
+        "directoryRecords": 425,
+        "validPolygons": 314,
+        "lgdReference": 425,
+        "lgdMatched": 311,
+        "lgdMatchPct": 99.0
+      },
+      "panchayats": {
+        "directoryRecords": 14373,
+        "validPolygons": 10949,
+        "lgdReference": 14373,
+        "lgdMatched": 10683,
+        "polygonCoveragePct": 76.2,
+        "lgdMatchPct": 97.6
+      },
+      "villages": {
+        "directoryRecords": 52589,
+        "validPolygons": 40057,
+        "lgdReference": 52589,
+        "lgdMatched": 36143,
+        "lgdMatchPct": 90.2
+      },
+      "lgdMatchPct": 97.6,
+      "datasetSource": "LGD Directory (2026-11-26) + LGD/Bharatmaps Districts, Blocks & Sub-Districts + LGD/Bharatmaps GramPanchayat_Boundary + LGD/Bharatmaps Village_Boundary",
+      "datasetDate": "2024\u20132026 (LGD directory 2026-11-26)",
+      "validationStatus": "Unvalidated / Partial Boundaries"
+    },
+    {
+      "stateCode": "11",
+      "stateName": "Sikkim",
+      "type": "State",
+      "districts": {
+        "directoryRecords": 6,
+        "validPolygons": 6,
+        "lgdReference": 6,
+        "lgdMatched": 6,
+        "lgdMatchPct": 100.0
+      },
+      "blocks": {
+        "directoryRecords": 34,
+        "validPolygons": 26,
+        "lgdReference": 34,
+        "lgdMatched": 26,
+        "parentDistrictMatched": 25,
+        "containmentVerified": 26,
+        "lgdMatchPct": 100.0
+      },
+      "subdistricts": {
+        "directoryRecords": 19,
+        "validPolygons": 9,
+        "lgdReference": 19,
+        "lgdMatched": 9,
+        "lgdMatchPct": 100.0
+      },
+      "panchayats": {
+        "directoryRecords": 199,
+        "validPolygons": 0,
+        "lgdReference": 199,
+        "lgdMatched": 0,
+        "polygonCoveragePct": 0.0,
+        "lgdMatchPct": 0.0
+      },
+      "villages": {
+        "directoryRecords": 485,
+        "validPolygons": 0,
+        "lgdReference": 485,
+        "lgdMatched": 0,
+        "lgdMatchPct": 0.0
+      },
+      "lgdMatchPct": 100.0,
+      "datasetSource": "LGD Directory (2026-11-26) + LGD/Bharatmaps Districts, Blocks & Sub-Districts",
+      "datasetDate": "2024\u20132026 (LGD directory 2026-11-26)",
+      "validationStatus": "Validated District & Block (No GP Polygons)"
+    },
+    {
+      "stateCode": "33",
+      "stateName": "Tamil Nadu",
+      "type": "State",
+      "districts": {
+        "directoryRecords": 38,
+        "validPolygons": 38,
+        "lgdReference": 38,
+        "lgdMatched": 38,
+        "lgdMatchPct": 100.0
+      },
+      "blocks": {
+        "directoryRecords": 392,
+        "validPolygons": 387,
+        "lgdReference": 392,
+        "lgdMatched": 386,
+        "parentDistrictMatched": 383,
+        "containmentVerified": 387,
+        "lgdMatchPct": 99.7
+      },
+      "subdistricts": {
+        "directoryRecords": 317,
+        "validPolygons": 300,
+        "lgdReference": 317,
+        "lgdMatched": 297,
+        "lgdMatchPct": 99.0
+      },
+      "panchayats": {
+        "directoryRecords": 12571,
+        "validPolygons": 11452,
+        "lgdReference": 12571,
+        "lgdMatched": 11408,
+        "polygonCoveragePct": 91.1,
+        "lgdMatchPct": 99.6
+      },
+      "villages": {
+        "directoryRecords": 18681,
+        "validPolygons": 18130,
+        "lgdReference": 18681,
+        "lgdMatched": 15745,
+        "lgdMatchPct": 86.8
+      },
+      "lgdMatchPct": 99.6,
+      "datasetSource": "LGD Directory (2026-11-26) + LGD/Bharatmaps Districts, Blocks & Sub-Districts + LGD/Bharatmaps GramPanchayat_Boundary + LGD/Bharatmaps Village_Boundary",
+      "datasetDate": "2024\u20132026 (LGD directory 2026-11-26)",
+      "validationStatus": "Verified Complete (State-GP)"
+    },
+    {
+      "stateCode": "36",
+      "stateName": "Telangana",
+      "type": "State",
+      "districts": {
+        "directoryRecords": 33,
+        "validPolygons": 33,
+        "lgdReference": 33,
+        "lgdMatched": 33,
+        "lgdMatchPct": 100.0
+      },
+      "blocks": {
+        "directoryRecords": 621,
+        "validPolygons": 588,
+        "lgdReference": 621,
+        "lgdMatched": 588,
+        "parentDistrictMatched": 578,
+        "containmentVerified": 588,
+        "lgdMatchPct": 100.0
+      },
+      "subdistricts": {
+        "directoryRecords": 621,
+        "validPolygons": 587,
+        "lgdReference": 621,
+        "lgdMatched": 587,
+        "lgdMatchPct": 100.0
+      },
+      "panchayats": {
+        "directoryRecords": 12760,
+        "validPolygons": 8154,
+        "lgdReference": 12760,
+        "lgdMatched": 8003,
+        "polygonCoveragePct": 63.9,
+        "lgdMatchPct": 98.1
+      },
+      "villages": {
+        "directoryRecords": 11450,
+        "validPolygons": 10722,
+        "lgdReference": 11450,
+        "lgdMatched": 10633,
+        "lgdMatchPct": 99.2
+      },
+      "lgdMatchPct": 98.4,
+      "datasetSource": "LGD Directory (2026-11-26) + LGD/Bharatmaps Districts, Blocks & Sub-Districts + LGD/Bharatmaps GramPanchayat_Boundary + LGD/Bharatmaps Village_Boundary",
+      "datasetDate": "2024\u20132026 (LGD directory 2026-11-26)",
+      "validationStatus": "Validated Partial (Incomplete GPs)"
+    },
+    {
+      "stateCode": "38",
+      "stateName": "The Dadra And Nagar Haveli And Daman And Diu",
+      "type": "Union Territory",
+      "districts": {
+        "directoryRecords": 3,
+        "validPolygons": 3,
+        "lgdReference": 3,
+        "lgdMatched": 3,
+        "lgdMatchPct": 100.0
+      },
+      "blocks": {
+        "directoryRecords": 3,
+        "validPolygons": 3,
+        "lgdReference": 3,
+        "lgdMatched": 3,
+        "parentDistrictMatched": 3,
+        "containmentVerified": 3,
+        "lgdMatchPct": 100.0
+      },
+      "subdistricts": {
+        "directoryRecords": 3,
+        "validPolygons": 3,
+        "lgdReference": 3,
+        "lgdMatched": 3,
+        "lgdMatchPct": 100.0
+      },
+      "panchayats": {
+        "directoryRecords": 50,
+        "validPolygons": 30,
+        "lgdReference": 50,
+        "lgdMatched": 30,
+        "polygonCoveragePct": 60.0,
+        "lgdMatchPct": 100.0
+      },
+      "villages": {
+        "directoryRecords": 101,
+        "validPolygons": 90,
+        "lgdReference": 101,
+        "lgdMatched": 81,
+        "lgdMatchPct": 90.0
+      },
+      "lgdMatchPct": 100.0,
+      "datasetSource": "LGD Directory (2026-11-26) + LGD/Bharatmaps Districts, Blocks & Sub-Districts + LGD/Bharatmaps GramPanchayat_Boundary + LGD/Bharatmaps Village_Boundary",
+      "datasetDate": "2024\u20132026 (LGD directory 2026-11-26)",
+      "validationStatus": "Validated Partial (Incomplete GPs)"
+    },
+    {
+      "stateCode": "16",
+      "stateName": "Tripura",
+      "type": "State",
+      "districts": {
+        "directoryRecords": 8,
+        "validPolygons": 8,
+        "lgdReference": 8,
+        "lgdMatched": 8,
+        "lgdMatchPct": 100.0
+      },
+      "blocks": {
+        "directoryRecords": 58,
+        "validPolygons": 58,
+        "lgdReference": 58,
+        "lgdMatched": 58,
+        "parentDistrictMatched": 58,
+        "containmentVerified": 58,
+        "lgdMatchPct": 100.0
+      },
+      "subdistricts": {
+        "directoryRecords": 23,
+        "validPolygons": 23,
+        "lgdReference": 23,
+        "lgdMatched": 23,
+        "lgdMatchPct": 100.0
+      },
+      "panchayats": {
+        "directoryRecords": 607,
+        "validPolygons": 601,
+        "lgdReference": 607,
+        "lgdMatched": 217,
+        "polygonCoveragePct": 99.0,
+        "lgdMatchPct": 36.1
+      },
+      "villages": {
+        "directoryRecords": 898,
+        "validPolygons": 861,
+        "lgdReference": 898,
+        "lgdMatched": 802,
+        "lgdMatchPct": 93.1
+      },
+      "lgdMatchPct": 44.3,
+      "datasetSource": "LGD Directory (2026-11-26) + LGD/Bharatmaps Districts, Blocks & Sub-Districts + LGD/Bharatmaps GramPanchayat_Boundary + LGD/Bharatmaps Village_Boundary",
+      "datasetDate": "2024\u20132026 (LGD directory 2026-11-26)",
+      "validationStatus": "Validated Partial (Incomplete GPs)"
+    },
+    {
+      "stateCode": "9",
+      "stateName": "Uttar Pradesh",
+      "type": "State",
+      "districts": {
+        "directoryRecords": 75,
+        "validPolygons": 75,
+        "lgdReference": 75,
+        "lgdMatched": 75,
+        "lgdMatchPct": 100.0
+      },
+      "blocks": {
+        "directoryRecords": 826,
+        "validPolygons": 822,
+        "lgdReference": 826,
+        "lgdMatched": 821,
+        "parentDistrictMatched": 820,
+        "containmentVerified": 822,
+        "lgdMatchPct": 99.9
+      },
+      "subdistricts": {
+        "directoryRecords": 350,
+        "validPolygons": 316,
+        "lgdReference": 350,
+        "lgdMatched": 314,
+        "lgdMatchPct": 99.4
+      },
+      "panchayats": {
+        "directoryRecords": 57694,
+        "validPolygons": 56138,
+        "lgdReference": 57694,
+        "lgdMatched": 55659,
+        "polygonCoveragePct": 97.3,
+        "lgdMatchPct": 99.1
+      },
+      "villages": {
+        "directoryRecords": 110295,
+        "validPolygons": 101524,
+        "lgdReference": 110295,
+        "lgdMatched": 95437,
+        "lgdMatchPct": 94.0
+      },
+      "lgdMatchPct": 99.2,
+      "datasetSource": "LGD Directory (2026-11-26) + LGD/Bharatmaps Districts, Blocks & Sub-Districts + LGD/Bharatmaps GramPanchayat_Boundary + LGD/Bharatmaps Village_Boundary",
+      "datasetDate": "2024\u20132026 (LGD directory 2026-11-26)",
+      "validationStatus": "Verified Complete (State-GP)"
+    },
+    {
+      "stateCode": "5",
+      "stateName": "Uttarakhand",
+      "type": "State",
+      "districts": {
+        "directoryRecords": 13,
+        "validPolygons": 13,
+        "lgdReference": 13,
+        "lgdMatched": 13,
+        "lgdMatchPct": 100.0
+      },
+      "blocks": {
+        "directoryRecords": 95,
+        "validPolygons": 95,
+        "lgdReference": 95,
+        "lgdMatched": 95,
+        "parentDistrictMatched": 95,
+        "containmentVerified": 95,
+        "lgdMatchPct": 100.0
+      },
+      "subdistricts": {
+        "directoryRecords": 129,
+        "validPolygons": 80,
+        "lgdReference": 129,
+        "lgdMatched": 80,
+        "lgdMatchPct": 100.0
+      },
+      "panchayats": {
+        "directoryRecords": 7817,
+        "validPolygons": 7407,
+        "lgdReference": 7817,
+        "lgdMatched": 7362,
+        "polygonCoveragePct": 94.8,
+        "lgdMatchPct": 99.4
+      },
+      "villages": {
+        "directoryRecords": 17343,
+        "validPolygons": 17453,
+        "lgdReference": 17343,
+        "lgdMatched": 14041,
+        "lgdMatchPct": 80.5
+      },
+      "lgdMatchPct": 99.4,
+      "datasetSource": "LGD Directory (2026-11-26) + LGD/Bharatmaps Districts, Blocks & Sub-Districts + LGD/Bharatmaps GramPanchayat_Boundary + LGD/Bharatmaps Village_Boundary",
+      "datasetDate": "2024\u20132026 (LGD directory 2026-11-26)",
+      "validationStatus": "Verified Complete (State-GP)"
+    },
+    {
+      "stateCode": "19",
+      "stateName": "West Bengal",
+      "type": "State",
+      "districts": {
+        "directoryRecords": 23,
+        "validPolygons": 23,
+        "lgdReference": 23,
+        "lgdMatched": 23,
+        "lgdMatchPct": 100.0
+      },
+      "blocks": {
+        "directoryRecords": 345,
+        "validPolygons": 344,
+        "lgdReference": 345,
+        "lgdMatched": 341,
+        "parentDistrictMatched": 340,
+        "containmentVerified": 344,
+        "lgdMatchPct": 99.1
+      },
+      "subdistricts": {
+        "directoryRecords": 346,
+        "validPolygons": 368,
+        "lgdReference": 346,
+        "lgdMatched": 340,
+        "lgdMatchPct": 92.4
+      },
+      "panchayats": {
+        "directoryRecords": 3339,
+        "validPolygons": 3256,
+        "lgdReference": 3339,
+        "lgdMatched": 3256,
+        "polygonCoveragePct": 97.5,
+        "lgdMatchPct": 100.0
+      },
+      "villages": {
+        "directoryRecords": 41005,
+        "validPolygons": 40456,
+        "lgdReference": 41005,
+        "lgdMatched": 38565,
+        "lgdMatchPct": 95.3
+      },
+      "lgdMatchPct": 99.2,
+      "datasetSource": "LGD Directory (2026-11-26) + LGD/Bharatmaps Districts, Blocks & Sub-Districts + LGD/Bharatmaps GramPanchayat_Boundary + LGD/Bharatmaps Village_Boundary",
+      "datasetDate": "2024\u20132026 (LGD directory 2026-11-26)",
+      "validationStatus": "Verified Complete (State-GP)"
+    }
+  ],
+  "sourceCatalog": [
+    {
+      "id": "lgd_directory_2026",
+      "name": "Local Government Directory (LGD) Official Administrative Code Tables",
+      "publisher": "Ministry of Panchayati Raj, Government of India (archived via ramSeraph/opendata)",
+      "url": "https://lgdirectory.gov.in/ | https://ramseraph.github.io/opendata/lgd/",
+      "observedDate": "2026-11-26",
+      "license": "Government Open Data License - India / Public Record",
+      "entities": [
+        "states (36)",
+        "districts (790)",
+        "subdistricts (7,112)",
+        "blocks (7,343)",
+        "pri_local_bodies (266,254)",
+        "villages (677,729)"
+      ]
+    },
+    {
+      "id": "lgd_bharatmaps_gis",
+      "name": "LGD / Bharatmaps Administrative Boundary Polygons",
+      "publisher": "NIC Bharatmaps / Ministry of Panchayati Raj (archived via ramSeraph/indian_admin_boundaries)",
+      "url": "https://mapservice.gov.in/gismapservice/rest/services/BharatMapService/ | https://github.com/ramSeraph/indian_admin_boundaries",
+      "datasetDate": "2024\u20132025",
+      "license": "CC0 1.0 + Government of India Public Map Attribution",
+      "layers": [
+        "LGD_States",
+        "LGD_Districts",
+        "LGD_Subdistricts",
+        "LGD_Blocks",
+        "LGD_panchayats",
+        "LGD_Villages"
+      ]
+    },
+    {
+      "id": "kerala_lsgd_osm",
+      "name": "Kerala Local Self-Government Department (941 Grama Panchayats)",
+      "publisher": "OpenStreetMap India / LSGD Kerala",
+      "datasetDate": "2025",
+      "license": "ODbL 1.0",
+      "note": "Retained as authoritative 100% Kerala Grama Panchayat baseline (941/941) alongside 0.28 deg ERA5 reanalysis."
+    },
+    {
+      "id": "survey_of_india_portal",
+      "name": "Survey of India Village Boundary Database",
+      "url": "https://surveyofindia.gov.in/pages/village-boundary-data-base-of-entire-india",
+      "accessNote": "Direct state ZIP archive catalog inspected (26 state links discovered; Chandigarh, Goa, Kerala shapefiles schema-verified). Remaining portal products on onlinemaps.surveyofindia.gov.in require user registration."
+    },
+    {
+      "id": "climate_grids",
+      "name": "NASA POWER (2020\u20132026), Open-Meteo ERA5 (2025/Nov 2026), Open-Meteo Forecast (2026), CMIP6 (2027)",
+      "resolution": "1.0 deg (~111 km) nationwide + 0.28 deg (~31 km) Kerala ERA5 2025",
+      "disclaimer": "Coarse gridded climate data spatially aggregated onto administrative boundaries; not direct local weather station telemetry."
+    }
+  ]
+}
